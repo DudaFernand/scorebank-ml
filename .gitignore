@@ -17,3 +17,7 @@ __pycache__/
 .vscode/
 .DS_Store
 Thumbs.db
+
+# Modelos e dados
+*.pyc
+models/*.pkl
