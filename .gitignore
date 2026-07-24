@@ -1,0 +1,19 @@
+# Ambiente virtual (local da máquina)
+venv/
+.venv/
+env/
+
+# Bytecode Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Variáveis de ambiente / segredos
+.env
+.env.*
+
+# IDE e SO
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
