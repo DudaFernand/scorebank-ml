@@ -47,6 +47,17 @@ uvicorn app.main:app --reload --host 0.0.0.0 --port 8000
 
 Documentação interativa: [http://127.0.0.1:8000/docs](http://127.0.0.1:8000/docs)
 
+## Docker
+
+Treine o modelo localmente antes do build (a imagem copia `models/`):
+
+```powershell
+python app/train.py
+docker compose up --build
+```
+
+API em [http://127.0.0.1:8000](http://127.0.0.1:8000). Para rodar em segundo plano: `docker compose up -d --build`. Parar: `docker compose down`.
+
 ### Endpoints
 
 | Método | Caminho   | Descrição                          |
@@ -86,6 +97,8 @@ scorebank-ml/
 │   ├── dataset_credito.csv
 │   └── gerar_dataset.py
 ├── models/          # Artefatos do modelo (após treinar)
+├── Dockerfile
+├── docker-compose.yml
 └── requirements.txt
 ```
 
